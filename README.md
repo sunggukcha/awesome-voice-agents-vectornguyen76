@@ -921,6 +921,7 @@ Measure what users feel: time to first audio, interruptions handled, tasks compl
 | [Coval benchmarks](https://github.com/coval-ai/benchmarks) | ![GitHub stars](https://badgen.net/github/stars/coval-ai/benchmarks) | Apache-2.0 | Reproducible latency and accuracy benchmarks for TTS, STT and speech-to-speech providers. |
 | [Open ASR Leaderboard](https://github.com/huggingface/open_asr_leaderboard) | ![GitHub stars](https://badgen.net/github/stars/huggingface/open_asr_leaderboard) | Apache-2.0 | Code behind the Hugging Face Open ASR Leaderboard ([live board](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)). |
 | [TTS Arena](https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2) | – | – | Blind pairwise voting on TTS models and services. |
+| [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) | Hugging Face | Other | Tests when a voice agent needs to search and whether it answers correctly before the caller speaks again. The data have custom non-commercial research terms. |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
